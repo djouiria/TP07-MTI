@@ -1,7 +1,4 @@
-"""
-Workshop No. 7 - Meta programming (Reflection) - Python
-Run each part and take a screenshot of its output for the report.
-"""
+
 from math import sqrt
 
 
